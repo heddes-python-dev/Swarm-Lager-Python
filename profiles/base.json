@@ -1,0 +1,73 @@
+{
+  "name": "baseline-estimate-v1",
+  "provenance": {
+    "status": "estimated",
+    "description": "Unkalibrierte Startwerte für Experimente; keine OEM-Leistungsdaten."
+  },
+  "clock": {
+    "time_step_seconds": 0.2
+  },
+  "arrivals": {
+    "receive_probability": 0.4
+  },
+  "service_seconds": {
+    "human": {
+      "PICK": [18, 28, 50],
+      "PUTAWAY": [16, 26, 45],
+      "RECEIVE": [45, 75, 130],
+      "QC": [15, 25, 45],
+      "PACK": [25, 40, 75],
+      "COUNT": [20, 35, 60],
+      "DISPATCH": [12, 20, 40]
+    },
+    "robot": {
+      "PICK": [4, 8, 15],
+      "PUTAWAY": [5, 10, 18],
+      "RECEIVE": [5, 9, 16],
+      "QC": [3, 6, 12],
+      "PACK": [8, 14, 24],
+      "COUNT": [4, 8, 14],
+      "DISPATCH": [3, 6, 12]
+    }
+  },
+  "motion": {
+    "grid": {
+      "max_speed_mps": 1.8,
+      "acceleration_mps2": 0.6,
+      "distance_per_cell_m": 1.4,
+      "height_per_level_m": 0.35,
+      "vertical_speed_mps": 0.5,
+      "ports": 1
+    },
+    "rack_climber": {
+      "max_speed_mps": 1.3,
+      "acceleration_mps2": 0.45,
+      "distance_per_cell_m": 2.0,
+      "height_per_level_m": 2.5,
+      "vertical_speed_mps": 0.7,
+      "ports": 2
+    }
+  },
+  "battery": {
+    "capacity_wh": 1000,
+    "drive_wh_per_m": 1.4,
+    "payload_wh_per_m_per_kg": 0.08,
+    "lift_wh_per_m": 2.8,
+    "reserve_pct": 20,
+    "max_charge_rate_wh_s": 18,
+    "cv_start_pct": 80,
+    "chargers": 1
+  },
+  "reliability": {
+    "mtbf_hours": 3500,
+    "mttr_seconds": [120, 210, 360]
+  },
+  "slotting": {
+    "forecast_picks_per_minute_per_demand_unit": 1.0,
+    "saved_seconds_per_pick_per_blocker": 8.0,
+    "move_seconds_per_bin": 20.0,
+    "energy_wh_per_bin": 0.5,
+    "seconds_per_wh": 2.0,
+    "minimum_net_savings_seconds": 0.0
+  }
+}
