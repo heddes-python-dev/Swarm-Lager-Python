@@ -233,3 +233,9 @@ Die Module sind klein gehalten; kein Python-Skript überschreitet 150 Zeilen.
 
 Validierung: `python3 -m pytest -q` – 59 Tests bestanden, auch in umgekehrter Testreihenfolge.
 Die lokale `pytest.ini` verhindert, dass Konfigurationen aus übergeordneten Projekten übernommen werden.
+
+## Autor & Lizenz
+
+Autor: Thomas Heddes / heddes-python-dev
+
+Lizenz: MIT (siehe [LICENSE](./LICENSE)).
